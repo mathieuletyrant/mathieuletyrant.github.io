@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathieu Le Tyrant</title>
+<meta name="description" content="Mathieu Le Tyrant, senior software engineer. Ex tech lead at PayFit, senior engineer at Primo. Builds Home Assistant integrations and self-hosted tools: Cozytouch, Quai, Snug, Lueur, Spotarr.">
+<meta name="author" content="Mathieu Le Tyrant">
+<link rel="canonical" href="https://mathieuletyrant.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Mathieu Le Tyrant">
+<meta property="og:description" content="Senior software engineer. Self-hosted tools and Home Assistant integrations.">
+<meta property="og:url" content="https://mathieuletyrant.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23111'/%3E%3Ctext x='16' y='21' font-family='Arial' font-weight='700' font-size='13' fill='%23fff' text-anchor='middle'%3EMLT%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Mathieu Le Tyrant",
+    "url": "https://mathieuletyrant.github.io/",
+    "jobTitle": "Senior Software Engineer",
+    "sameAs": ["https://github.com/mathieuletyrant"],
+    "knowsAbout": ["Software engineering", "Home Assistant", "Self-hosting", "iOS"]
+  }
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE quiet personal page, minimal as asked
+   IDEA a well-set index card: name, what I do, what I made
+   PICTURE the type itself; no illustration
+   COLOUR white / near-black, one orange accent on hover and the dot
+   TYPE Inter Tight 600 + Inter
+   LAYOUT one left-aligned column; rows of label + text, stacking on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f10);--ink:light-dark(#111112,#ededee);--mute:light-dark(#6b6b70,#8e8e94);--line:light-dark(#ececee,#232326);--acc:#ff4f00}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:720px;padding:clamp(48px,10vw,120px) max(6vw,20px) 64px}
+h1,h2{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:600;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(34px,6vw,48px);line-height:1.05}
+h1 i{display:inline-block;width:.22em;height:.22em;border-radius:50%;background:var(--acc);margin-left:.08em;font-style:normal}
+.role{font-size:17px;color:var(--mute);margin:10px 0 0}
+.bio{font-size:17px;max-width:34em;margin:36px 0 0}
+.links{display:flex;flex-wrap:wrap;gap:8px 24px;margin:28px 0 0;padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+.links a,.row a.t{border-bottom:1px solid var(--line);transition:border-color .15s,color .15s}
+.links a:hover,.row a.t:hover{color:var(--acc);border-color:var(--acc)}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
+section{margin-top:72px}
+h2{font-size:15px;font-weight:500;color:var(--mute);letter-spacing:0;margin-bottom:16px}
+.row{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}
+.row:last-child{border-bottom:1px solid var(--line)}
+.k{color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
+.row p{margin:2px 0 0;color:var(--mute);font-size:15px}
+.t{font-weight:500}
+footer{margin-top:72px;color:var(--mute);font-size:14px}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr)}.k{font-size:14px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Mathieu Le Tyrant<i aria-hidden="true"></i></h1>
+    <p class="role">Senior software engineer</p>
+  </header>
+
+  <p class="bio">I build products for a living and self-hosted software for fun. Six years at PayFit, from software engineer to tech lead, then senior engineer at Primo. On the side: Home Assistant integrations, a home media stack and the iPhone apps that sit on top of it.</p>
+
+  <ul class="links">
+    <li><a href="https://github.com/mathieuletyrant">GitHub</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+  </ul>
+
+  <section id="experience" aria-labelledby="h-exp">
+    <h2 id="h-exp">Experience</h2>
+    <div class="row"><span class="k">2024 – 2027</span><div><a class="t" href="https://getprimo.com/">Primo</a><p>Senior Engineer</p></div></div>
+    <div class="row"><span class="k">2018 – 2024</span><div><a class="t" href="https://payfit.com">PayFit</a><p>Software Engineer to Tech Lead</p></div></div>
+  </section>
+
+  <section id="projects" aria-labelledby="h-proj">
+    <h2 id="h-proj">Projects</h2>
+    <div class="row"><span class="k">iOS · self-hosted</span><div><a class="t" href="https://quai.stream">Quai</a><p>Radarr, Sonarr and Jellyfin live on your iPhone's Lock Screen. Open source.</p></div></div>
+    <div class="row"><span class="k">Home Assistant</span><div><a class="t" href="https://github.com/mathieuletyrant/cozytouch-hacs">Cozytouch</a><p>Atlantic Cozytouch integration for Home Assistant, available through HACS.</p></div></div>
+    <div class="row"><span class="k">Self-hosted</span><div><a class="t" href="https://github.com/mathieuletyrant/spotarr">Spotarr</a><p>Share a reel from your iPhone and get the film: an LLM watches and listens, TMDB confirms, Seerr adds it.</p></div></div>
+    <div class="row"><span class="k">Self-hosted</span><div><a class="t" href="https://github.com/mathieuletyrant/snug">Snug</a><p>A cozy TV series tracker with per-episode progress, Jellyfin webhook and a PWA.</p></div></div>
+    <div class="row"><span class="k">Self-hosted</span><div><a class="t" href="https://github.com/mathieuletyrant/lueur">Lueur</a><p>Philips Hue ambilight for Jellyfin: each film is analysed once, then the lights follow the screen.</p></div></div>
+    <div class="row"><span class="k">macOS</span><div><a class="t" href="https://github.com/mathieuletyrant/retroscan">Retroscan</a><p>Scans from a networked Brother printer, cuts out every print, turns faces upright and embeds the metadata.</p></div></div>
+    <div class="row"><span class="k">Web app</span><div><a class="t" href="https://www.superduty.app/">SuperDuty</a><p>Team rotation scheduling, made simple.</p></div></div>
+    <div class="row"><span class="k">VS Code</span><div><a class="t" href="https://github.com/mathieuletyrant/route-scout">RouteScout</a><p>Finds where each OpenAPI endpoint is used across your codebase.</p></div></div>
+    <div class="row"><span class="k">CLI</span><div><a class="t" href="https://github.com/mathieuletyrant/git-whisper">Git Whisper</a><p>Meaningful, consistent commit messages written by AI.</p></div></div>
+  </section>
+
+  <footer>© 2026 Mathieu Le Tyrant · <a href="https://github.com/mathieuletyrant">github.com/mathieuletyrant</a></footer>
+</main>
+</body>
+</html>
